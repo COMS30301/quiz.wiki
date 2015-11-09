@@ -266,6 +266,9 @@ Please submit only the following files:
     * a medium question is one that requires some degree of problem-solving;
     * a hard question is one that requires some thinking beyond what was discussed in the lectures.
 
+# Assignment description #
+Full assignment description is available [here](https://github.com/So-Cool/quick-quiz/wiki/Option-3:-ML-Quiz).
+
 # TODO #
  - [ ] Insert image in response text.
  - [ ] Multi-line questions.
