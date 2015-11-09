@@ -2,7 +2,8 @@
 
 The goal of this assignment is to come up with a set of varied quiz questions and answers to test someone's knowledge of machine learning. This assignment has the benefit that you revise the material while you're doing the assignment, so you'll be well prepared for the January exam.
 
-We have developed a simple authoring environment in Python, which can be downloaded [here](https://github.com/So-Cool/quick-quiz/archive/v1.0.zip). Notice that you may need to install `Python 2.x` on your machine to work with the authoring environment, but otherwise no Python programming is required.
+We have developed a simple authoring environment in Python, which can be downloaded [here](https://github.com/So-Cool/quick-quiz/archive/v1.0.zip). Notice that you may need to install `Python 2.x` on your machine to work with the authoring environment, but otherwise no Python programming is required.  
+Detailed description of the authoring environment is available [here](https://github.com/So-Cool/quick-quiz/wiki#quick-quiz-generator). In short, you are required to write your question in *Markdown*-like format - pure text file - and compile it to html web-page with provided tool.
 
 A small demo of the kinds of question you can produce with the tool can be found [here](http://so-cool.github.io/quick-quiz/my_quiz.html). Notice that each question needs to be tagged with the relevant section from the book (chapter.section i.e. 2.4) and the level of difficulty (easy - medium - hard). You will primarily be marked on the extent to which your questions test someone's understanding of the material, and on the variety of question styles, difficulty levels, and material covered. The minimum requirements are as follows:
 
