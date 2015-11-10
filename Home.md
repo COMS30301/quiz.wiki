@@ -268,9 +268,3 @@ Please submit only the following files:
 
 # Assignment description #
 Full assignment description is available [here](https://github.com/So-Cool/quick-quiz/wiki/Option-3:-ML-Quiz).
-
-# TODO #
- - [ ] Insert image in response text.
- - [ ] Multi-line questions.
- - [ ] Question feedback.
- - [ ] Question marking.
