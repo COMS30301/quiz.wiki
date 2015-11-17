@@ -4,6 +4,7 @@ A quick quiz generator focused on content; not platform.
 To generate a quiz create a text file with `.quiz` extension in the root of this folder structure (where `README.md` is located).
 
 Each quiz file must contain definition of:
+
  - `uid:` - your Bristol user ID e.g. `uid:ab12345`,
  - `title:` - the title of your quiz e.g. `title: My awesome ML quiz`,
  - `url:` - url to your quiz; if you host it on GitHub give a link to your GitHub repository otherwise put `url: 127.0.0.1`.
@@ -14,6 +15,7 @@ Each question is wrapped between `#1` and `1#`, where `1` in this example is que
 
 ## Types of question ##
 You can specify the following types of question:
+
  - Single choice (`single` keyword)
  - Multiple choice (`multiple` keyword)
  - Order elements (`sort` keyword)
@@ -61,19 +63,20 @@ For *filling-in contingency matrix* in the answer field create text based matrix
 ```
 answers:cloze_answer:
 
-1 | 2 | 3
+1 | 4 | 5
 ----------
-4 | 5 | 9
+2 | 5 | 7
 ----------
-5 | 7 | 12
+3 | 9 | 12
+
 ```
 Where the numbers are as follows:
 
-|             | Actual + | Actual - |   |
-|-------------|----------|----------|---|
-| Predicted + | 1        | 2        | 3 |
-| Predicted - | 4        | 5        | 9 |
-|             | 5        | 7        |   |
+|          | Predicted + | Predicted - |    |
+|----------|-------------|-------------|----|
+| Actual + | 1           | 4           | 5  |
+| Actual - | 2           | 5           | 7  |
+|          | 3           | 9           | 12 |
 
 Finally, for *object matching* create bullet list containing question and answer separated by `<->` symbol i.e. `- question <-> answer` e.g.
 ```
@@ -88,6 +91,7 @@ For more details please see `.quiz` file attached below.
 ## Question flags ##
 ### Required parameters ###
 The following parameters are required:
+
  - `difficulty:` defines difficulty of the questions; possibilities are: *easy*, *medium* and *hard*.
  - `reference:` defines ML book chapter and section that the question corresponds to; it is given in format **chapter<dot>section** e.g. `5.12`.
  - `question:` defines the question text that will be asked; it must be contained in one line; both *in-line* LaTeX (i.e. `$\LaTeX$`) and *display* LaTeX (i.e. `$$\LaTeX$$`) are supported.
@@ -209,14 +213,14 @@ answers:blank_answer:
 difficulty: hard
 reference: 3.3
 question:
-  Fill in contingency matrix.<br><br>1TB<br>5TN<br>12 in total<br>5 actual positive
+  Fill in contingency matrix.<br><br>1TP<br>5TN<br>12 in total<br>5 actual positive
 answers:cloze_answer:
 
-1 | 2 | 3
+1 | 4 | 5
 ----------
-4 | 5 | 9
+2 | 5 | 7
 ----------
-5 | 7 | 12
+3 | 9 | 12
 
 5#
 
@@ -252,12 +256,15 @@ optional arguments:
   -a, --all             generate all of the questions
   -d, --debug           indicate the correct answer in the question
   -f, --feedback        generate feedback for all questions
+  -e, --extract         export marked questions to separate file
+  -s, --separate        generate all of the questions in separate files
 ```
 
-Therefore, flag `-a` compiles all of the questions in given `.quiz` file. `-q 7` compiles only question `#7`. `-d` will generate an HTML with correct answers indicated by *chevron* symbol - really useful feature for questions development.
+Therefore, flag `-a` compiles all of the questions in given `.quiz` file into one HTML. `-q 7` compiles only question `#7`. `-s` will compile all of the questions and place each one in separate HTML file. `-d` will generate an HTML with correct answers indicated by *chevron* symbol - really useful feature for questions development.
 
 # Submission #
 Please submit only the following files:
+
 - `.quiz` file containing all of your questions; please make sure that it compiles on 2.11 MVB machines.
 - `.html` file containing all of your compiled questions.
 - `img` folder containing all used images if any.
@@ -268,3 +275,71 @@ Please submit only the following files:
 
 # Assignment description #
 Full assignment description is available [here](https://github.com/So-Cool/quick-quiz/wiki/Option-3:-ML-Quiz).
+
+# Marking - markers only #
+**Please do not use these options!**
+
+## Feedback ##
+For marking purposes you may leave feedback to each question with additional flag `feedback` e.g.:
+```
+#1
+feedback:
+  It is too easy.
+difficulty : easy
+reference : 5.2
+question:
+  Which of the following is $\LaTeX$ equation?
+image::
+  img/unicorn.jpg
+image: my caption :
+  img/unicorn.jpg
+// these are answers, a correct answer
+// is indicated by a "*"
+answers:single:
+  - 2 * 2
+  - 2 - 3
+  * $ \frac{7}{2} + 3 $
+  - seven plus two
+1#
+```
+
+Feedback flag **must** be the first one after question number.
+
+## Question indicator ##
+It is possible to put questions into two categories:
+
+ - good question - `-` indicator,
+ - good with small flaws - `~` indicator.
+
+they need to be placed right after question definition; please see example below for usage.
+
+```
+#1 -
+difficulty : easy
+reference : 5.2
+question:
+  Which of the following is $\LaTeX$ equation?
+image::
+  img/unicorn.jpg
+image: my caption :
+  img/unicorn.jpg
+// these are answers, a correct answer
+// is indicated by a "*"
+answers:single:
+  - 2 * 2
+  - 2 - 3
+  * $ \frac{7}{2} + 3 $
+  - seven plus two
+1#
+
+#3 ~
+difficulty : hard
+reference : 12.2
+question:
+  Order the following numbers:
+answers:sort:
+  2) 26
+  1) 19
+  3) 100
+3#
+```
