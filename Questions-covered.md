@@ -8,7 +8,7 @@
 
 
 | Question difficulty | Guideline                                                                                                                                     | Questions using this type |
-|---------------------+-----------------------------------------------------------------------------------------------------------------------------------------------+---------------------------|
+|--------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------|
 | 1                   | can be answered by looking up a specific passage in the book (e.g., match the following impurity measures with their mathematical definition) |                           |
 | 2                   | requires some straightforward reasoning or calculation (e.g., complete the following contingency table)                                       |                           |
 | 3                   | requires more involved reasoning or calculation (e.g., a question involving some training data)                                               |                           |
