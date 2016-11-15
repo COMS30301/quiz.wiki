@@ -13,5 +13,4 @@
 | 2                   | requires some straightforward reasoning or calculation (e.g., complete the following contingency table)                                       |                           |
 | 3                   | requires more involved reasoning or calculation (e.g., a question involving some training data)                                               |                           |
 | 4                   | requires reasoning beyond what was discussed in the lectures (e.g., material on starred slides such as kernel methods)                        |                           |
-| 5                   | a question on an advanced topic that was not discussed in the book (e.g., topics discussed in the epilogue)                                   |                           |
-                               |                           |
+| 5                   | a question on an advanced topic that was not discussed in the book (e.g., topics discussed in the epilogue) |                   |
