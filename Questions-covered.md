@@ -17,7 +17,7 @@
 
 
 | Chapter | Chapter Name                        | Questions covering chapter |
-|---------+-------------------------------------+----------------------------|
+|---------|-------------------------------------|----------------------------|
 | 1       | Prologue                            |                            |
 | 2       | The ingredients of machine learning |                            |
 | 3       | Binary classification               |                            |
