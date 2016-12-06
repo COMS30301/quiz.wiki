@@ -13,7 +13,7 @@ The minimum requirements for people working in pairs are as follows:
 * In order to pass at 70% you need to have produced 24 questions, each covering a different section in the book. Your questions should have an average difficulty level of at least 3, all fields in the `JSON` format should be populated, and the conditions for a pass at 40% should be satisfied. 
 * Each question at difficulty level 5 will score an additional 5%. 
 
-People working on their own can submit 6 questions for a pass at 40% and 12 questions for a pass at 70%. 
+People working on their own can submit 6 questions for a pass at 40% and 12 questions for a pass at 70% (in the latter case you still need to cover all 12 chapters in the book: i.e., one question per chapter). 
 
 In marking we will review, and if necessary adjust, the reported difficulty level; any downward adjustment will lose marks proportionally. Similarly, we will judge the quality of the questions, explanations, hints, workings etc. and subtract marks proportionally if there is room for improvement. 
 
