@@ -41,7 +41,7 @@ The following parameters are required for each question:
  - `"source":` is a reference to a book (with chapter and section) or a web page that inspired the question.
  - `"comments":` should briefly describe what knowledge it tests, and what your rationale for classifying it with given difficulty is. Additionally, you may want to include any other comments that might be relevant while marking the question.
 
-### Optional parameters ###
+### Optional parameters: including images ###
 You can optionally attach image(s) to your question with `"images":` field being a list of dictionaries, each containing `"url":` and *optionally* `"caption":`, e.g.
 ```
 "images": [
