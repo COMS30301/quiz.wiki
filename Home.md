@@ -50,6 +50,8 @@ You can optionally attach image(s) to your question with `"images":` field being
 ]
 ```
 
+**All images must be placed in `img` folder**, regardless of whether you use the above syntax or include them with pure HTML.
+
 ## Types of question ##
 You can specify the following types of question:
 
