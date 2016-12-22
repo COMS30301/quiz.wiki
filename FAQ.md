@@ -1,6 +1,6 @@
 # Quiz: Frequently Asked Questions #
 
-## I don't understand marking criteria ##
+## I don't understand the marking criteria ##
 | mark | pair | individual |
 |------|------|------------|
 | 40%  | **12 questions**, **one for each of the 12 chapters** in the book (this includes chapters 4 and 10 which are not part of the examinable material) and **two for each of the 6 question types** (parameter answer_type). Each question should be at **difficulty level 2 or higher**, and **all fields in the JSON** format should be populated (explanations, hints, workings, etc.) | **6 questions**, each covering **different chapter** in the book (this includes chapters 4 and 10 which are not part of the examinable material) and **one for each of the 6 question types** (parameter answer_type). Each question should be at **difficulty level 2 or higher**, and **all fields in the JSON** format should be populated (explanations, hints, workings, etc.) |
