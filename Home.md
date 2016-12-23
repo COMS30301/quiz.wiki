@@ -207,7 +207,7 @@ As the quiz file is translated into HTML the questions and answers support HTML 
 Moreover, both *in-line* LaTeX (introduced by `$` environment e.g. `$\LaTeX$`) and *display* LaTeX (introduced by `$$` environment e.g. `$$\LaTeX$$`) are supported.
 
 ## Online quiz example ##
-See an [example quiz](http://so-cool.github.io/quick-quiz/my_quiz.html).
+See an [example quiz](http://coms30301.github.io/quiz/).
 
 ## Not compiling questions ##
 If your question is not compiling and you have followed all the guidelines given in this document you can email me for help.  
@@ -223,7 +223,7 @@ First, create a quiz text file using the following format (named `my_quiz.quiz` 
   // <- (this is a comment and will be ignored)
 
   // this is the url for your quiz
-  "url": "http://so-cool.github.io/quick-quiz/",
+  "url": "http://coms30301.github.io/quiz/",
 
   // this are your UoB candidate numbers as a comma separated list
   "candidate_number": [12345, 54321],
@@ -444,4 +444,4 @@ Finally, `-t` creates a *tarball* (archive) with all the files necessary for sub
 Please submit only a tarball with your quiz created with `-t` option. Your submission will primarily be marked on the diversity and originality of your questions, as well as your assessment of their difficulty level.
 
 # Assignment description #
-Full assignment description is available [here](https://github.com/So-Cool/quick-quiz/wiki/Option-3:-ML-Quiz).
+Full assignment description is available [here](https://github.com/coms30301/quiz/wiki/Option-3:-ML-Quiz).
