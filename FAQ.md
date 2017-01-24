@@ -9,3 +9,6 @@
 
 ## If I work on my own, does every question of difficulty 5 score an additional 10% ##
 **No.** Regardless of whether you're working in a pair or on your own every question of difficulty 5 is always **5%**.
+
+## Can I compile my quiz at my own machine for submission ##
+**No**. You have to compile the quiz for submission using the MVB 2.11 lab machines. If it doesn't compile there a penalty will be applied to your mark.
